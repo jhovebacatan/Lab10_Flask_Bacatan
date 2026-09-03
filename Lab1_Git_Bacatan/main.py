@@ -1,4 +1,3 @@
 print("Lab 1: Version Control")
 print("Author: [Jhove]")
 print("Student ID: TUPM-26-3609")
-print("Class Section: [BSECE-1C]")
